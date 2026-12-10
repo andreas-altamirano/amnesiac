@@ -1,9 +1,0 @@
-# real data and outputs stay out of git
-*.csv
-!examples/**/*.csv
-kept*.jsonl
-receipt*.json
-__pycache__/
-.pytest_cache/
-*.egg-info/
-.DS_Store

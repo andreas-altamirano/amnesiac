@@ -1,6 +1,0 @@
-{
-  "instruction": "You are classifying one card-statement merchant description. Decide what kind of place it is. If you are not sure, answer unsure.",
-  "fields": {
-    "kind": {"type": "enum", "values": ["restaurant", "cafe", "bar", "bakery", "not_food", "unsure"]}
-  }
-}
